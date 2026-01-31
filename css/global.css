@@ -1,0 +1,114 @@
+*{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.faa{
+    padding-top: 12px;
+}
+.mtt{
+    margin-top: 85px;
+}
+.bg-1{
+    background-color: azure;
+}
+.bg-2{
+    background-color: #FAFAFA;
+}
+.img1{
+    background-image: url("/image/img1.jpg/472/314");
+    background-position: center;
+    background-size:cover;
+}
+.pad{
+    padding: 200px 50px !important;
+}
+.pad-1{
+    padding: 100px 40px !important;
+}
+.c-font-1{
+    font-family:cursive;
+    font-weight: 500;
+}
+.c-font-2 {
+  font-family: "Hurricane", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.b1{
+    background-image: url("/image/img1.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.b2{
+    background-image: url("/image/img2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.b3{
+    background-image: url("/image/img3.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.b4{
+    background-image: url("/image/img4.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.b5{
+    background-image: url("/image/img5.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.text-decoration-underline,.text-decoration-none:hover{
+    text-decoration:underline !important;
+    cursor: pointer;
+}
+.abc{
+    scale: 1;
+    transition: 0.3s ease;
+}
+.abc:hover{
+    color: black;
+    scale: 1.2;
+}
+.icons{
+    top: 65%;
+    left: 25%;
+}
+.card{
+    width: 100%;
+    height: 430px;
+    overflow: hidden;
+    background:content-box
+}
+.card img{
+    width: 100%;
+    height: 300px;
+}
+.card:hover{
+    .icons{
+        display: block !important;
+        animation: move 1s ease-out forwards;
+    }
+}
+@keyframes move {
+  from {
+    transform: translateY(-0);
+  }
+  to {
+    transform: translateY(-80px);
+  }
+}
+.nnn:hover{
+    background-color: green !important;
+}
+
+.zoom{
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    height: 100% !important;
+    width: 100% !important;
+    
+}

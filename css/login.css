@@ -1,0 +1,35 @@
+body,html{
+    background-image: url("/image/img-login.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.marg-t{
+    margin-top: 20vh !important;
+}
+.i-size{
+    font-size: 12px;
+    position: relative;
+    top: -27px;
+    left: 6px;
+}
+.i-2{
+    font-size: 15px !important;
+}
+.i-3{
+    left: 90% !important;
+}
+.sizz{
+    font-size: 8px;
+}
+.ddd{
+    position: relative;
+    top: -30px;
+}
+.back{
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+}
+input{
+    background-color: transparent;
+}

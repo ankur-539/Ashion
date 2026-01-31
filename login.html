@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        @import url("./lib/bootstrap/css/bootstrap.min.css");
+        @import url("./lib/animated.css");
+        @import url("./lib/fontawesome/css/font-awesome.min.css");
+        @import url("css/login.css");
+        /* @import url("./css/responsive.css"); */
+        /* @import url("./css/print.css"); */
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid d-flex align-items-center justify-content-center">
+        <div class="row marg-t">
+            <div class="col-sm-4"></div>
+            <div class="col-sm-4 back p-5 border border-dark rounded-4 border-opacity-25 w-100">
+                <p class="fs-1 fw-bold pb-2 text-center">Login</p>
+                <div class=" ">
+                    <input type="email" placeholder="Email"
+                        class="ps-4 border-0 fw-medium border-bottom text-white border-black w-100">
+                    <i class="fa fa-envelope i-size i-1" aria-hidden="true"></i>
+                </div>
+                <div class="">
+                    <input type="password" placeholder="Password"
+                        class="ps-4 border-0 fw-medium border-bottom text-white border-black w-100">
+                    <i class="fa fa-lock i-size i-2" aria-hidden="true"></i>
+                    <i class="fa fa-eye-slash i-size i-3" aria-hidden="true"></i>
+                </div>
+                <div class="w-100 d-flex justify-content-between sizz ddd">
+                    <div class="d-flex align-items-center text-center justify-content-center">
+                        <input type="checkbox" aria-label="#">
+                        <p class="pt-3 text-white opacity-50">Remember me</p>
+                    </div>
+                    <a href="./otp.html" class="pt-3 text-light opacity-75">Forgot password?</a>
+                </div>
+                <a href="index.html" class="btn btn-primary w-100 fw-bold rounded-pill">Login</a>
+                <div class="w-100 d-flex justify-content-center mt-3 gap-1">
+                    <p class="text-white i-2 opacity-50">Don't have an account ?</p>
+                    <a href="signup.html" class="i-2 text-light opacity-75">Sign up</a>
+                </div>
+            </div>
+            <div class="col-sm-4"></div>
+        </div>
+
+    </div>
+</body>
+
+</html>

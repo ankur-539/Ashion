@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        @import url("./lib/bootstrap/css/bootstrap.min.css");
+        @import url("./lib/animated.css");
+        @import url("./lib/fontawesome/css/font-awesome.min.css");
+        @import url("./css/global.css");
+        @import url("./css/responsive.css");
+        @import url("./css/print.css");
+        @import url('https://fonts.googleapis.com/css2?family=Hurricane&display=swap');
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg bg-1 p-3 fixed-top shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand c-font-1 fs-3" href="./index.html">Ashion</a>
+            <button class="btn navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop"
+                aria-controls="staticBackdrop">
+                <i class="fa fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
+                aria-labelledby="staticBackdropLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="staticBackdropLabel">Ashion</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <div class="navbar-nav w-75 d-flex justify-content-end gap-2">
+                        <a class="nav-link abc" href="./index.html">HOME</a>
+                        <a class="nav-link abc" href="./women.html">WOMEN'S</a>
+                        <a class="nav-link abc" href="./men.html">MEN'S</a>
+                        <a class="nav-link abc glow-text text-danger text-decoration-underline" href="#">Kid's</a>
+                        <a class="nav-link abc" href="./contact.html">CONTACT</a>
+                    </div>
+                    <div class="navbar-nav w-50 d-flex justify-content-end">
+                        <a class="nav-link" href="./login.html">Login</a>
+                        <i class="fa fa-search nav-link faa" aria-hidden="true"></i>
+                        <i class="fa fa-heart-o nav-link faa" aria-hidden="true"></i>
+                        <i class="fa fa-shopping-bag nav-link faa" aria-hidden="true"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container pt-5 mtt">
+        <div class="row">
+            <div class="col-md-12">
+                <h1 class="text-black text-center text-decoration-underline">- Kids's collection -</h1>
+            </div>
+        </div>
+        <div class="row g-0 " id="cards">
+
+        </div>
+    </div>
+
+
+
+    <div class="container-fluid ps-5 pe-5 bg-dark text-white shadow">
+        <div class="row p-5 pb-0 g-0">
+            <hr>
+            <div class="col-md-3 p-5 d-flex flex-column align-items-center">
+                <a class="navbar-brand c-font-1 fs-3" href="#">Ashion</a>
+                <p>Cloth Company</p>
+            </div>
+            <div class="col-md-3 p-5 d-flex flex-column align-items-center">
+                <a class="navbar-brand fw-bold pb-2" href="#">Quick links</a>
+                <p>About</p>
+                <p>Blogs</p>
+                <p>FAQ</p>
+            </div>
+            <div class="col-md-3 p-5 d-flex flex-column align-items-center">
+                <a class="navbar-brand fw-bold pb-2" href="#">Account</a>
+                <p>My Account</p>
+                <p>Wishlist</p>
+                <p>Orders Tracking</p>
+            </div>
+            <div class="col-md-3 p-5 d-flex flex-column align-items-center">
+                <a class="navbar-brand fw-bold pb-2" href="#">New Seller</a>
+                <p>Contack</p>
+                <p>Mail</p>
+            </div>
+        </div>
+    </div>    
+
+
+    <script src="./lib/jquery.js"></script>
+    <script src="./lib/bootstrap/js/bootstrap.bundle.js"></script>
+    <script src="./js/kid.js"></script>    
+
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <style>
+        @import url("./lib/bootstrap/css/bootstrap.min.css");
+        @import url("./lib/animated.css");
+        @import url("./css/signup.css");
+        @import url("./lib/fontawesome/css/font-awesome.min.css");
+        /* @import url("./css/responsive.css"); */
+        /* @import url("./css/print.css"); */
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid d-flex align-items-center justify-content-center">
+        <div class="row marg-t">
+            <div class="col-sm-4"></div>
+            <div class="col-sm-4 back p-5 border border-dark rounded-4 border-opacity-25 w-100">
+                <p class="fs-3 fw-bold pb-2 text-center">Create an account</p>
+                <div class=" ">
+                    <input type="text" placeholder="Name" class="ps-4 border-0 fw-medium border-bottom text-white border-black w-100">
+                    <i class="fa fa-user i-size i-1" aria-hidden="true"></i>
+                </div>
+                <div class=" ">
+                    <input type="email" placeholder="Email" class="ps-4 border-0 fw-medium border-bottom text-white border-black w-100">
+                    <i class="fa fa-envelope i-size i-1" aria-hidden="true"></i>
+                </div>
+                <div class="">
+                    <input type="password" placeholder="Password" class="ps-4 border-0 fw-medium border-bottom text-white border-black w-100">
+                    <i class="fa fa-lock i-size i-2" aria-hidden="true"></i>
+                    <i class="fa fa-eye-slash i-size i-3" aria-hidden="true"></i>
+                </div>
+                <div class="">
+                    <input type="password" placeholder="Confirm Password" class="ps-4 border-0 fw-medium border-bottom text-white border-black w-100">
+                    <i class="fa fa-lock i-size i-2" aria-hidden="true"></i>
+                    <i class="fa fa-eye-slash i-size i-3" aria-hidden="true"></i>
+                </div>
+                <div class="w-100 d-flex justify-content-between sizz ddd">
+                    <div class="d-flex align-items-center text-center justify-content-center">
+                        <input type="checkbox">
+                        <p class="pt-3 text-white opacity-50" >Remember me</p>
+                    </div>
+                   
+                </div>
+                <a href="login.html" class="btn btn-success w-100 fw-bold rounded-pill">Sign up</a>
+                <div class="w-100 d-flex justify-content-center mt-3 gap-1">
+                    <p class="text-white i-2 opacity-50">Already have an account ?</p>
+                    <a href="login.html" class="i-2 text-light opacity-75">Login</a>
+                </div>
+            </div>
+            <div class="col-sm-4"></div>
+        </div>
+
+    <script src=" ./lib/jquery.js"></script>
+    <script src="./lib/bootstrap/js/bootstrap.bundle.js"></script>
+    <script src="./js/signup.js"></script>
+    </div>
+</body>
+
+</html>
